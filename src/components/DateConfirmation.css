@@ -1,0 +1,135 @@
+/* Global Styles */
+html, body {
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(135deg, #ffe0e9, #e0f7fa);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  
+  /* Main container */
+  .form-container {
+    min-height: 100vh;
+    width: 100%;
+    max-width: 600px;
+    padding: 24px;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Heading */
+  .form-container h2 {
+    font-size: clamp(24px, 6vw, 40px);
+    margin-bottom: 24px;
+    color: #ff4d6d;
+    text-align: center;
+  }
+  
+  /* Form layout */
+  .date-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+  }
+  
+  /* Label and input styling */
+  .date-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: #333;
+    font-size: 16px;
+  }
+  
+  .date-form input[type="text"],
+  .date-form input[type="time"],
+  .date-form input[type="date"],
+  .date-form textarea,
+  .date-form select {
+    color: #333;
+    padding: 12px 16px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 16px;
+    background-color: #fafafa;
+    transition: border-color 0.3s ease;
+    
+  }
+  
+  .date-form input:focus,
+  .date-form textarea:focus,
+  .date-form select:focus {
+    border-color: #ff4d6d;
+    outline: none;
+    background-color: #fff0f3;
+  }
+  
+  .date-form textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  /* Custom dropdown arrow */
+  .date-form select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg fill='%23666' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 24px;
+  }
+  
+  /* Submit button */
+  .date-form button {
+    background-color: #ff4d6d;
+    color: white;
+    font-size: 18px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: center;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .date-form button:hover {
+    background-color: #c9184a;
+  }
+  
+  /* Scrollbar styling */
+  .form-container::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .form-container::-webkit-scrollbar-thumb {
+    background-color: #ff4d6d;
+    border-radius: 8px;
+  }
+  
+  .form-container::-webkit-scrollbar-track {
+    background-color: #fff0f3;
+  }
+  
+  /* Datepicker navigation buttons */
+  .react-datepicker__navigation {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .react-datepicker__navigation-icon {
+    width: 20px;
+    height: 20px;
+  }
+  

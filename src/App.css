@@ -1,0 +1,153 @@
+/* Base container */
+.container-box {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffe0e9, #e0f7fa);
+  font-family: 'Poppins', sans-serif;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+/* Outer box */
+.outer-box {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  max-height: 200vh;
+  border-radius: 24px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  
+  
+}
+
+/* Inner box */
+.inner-box {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.3);
+  padding: 2rem 1rem;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Heading */
+.inner-box h2 {
+  font-size: 1.5rem;
+  color: #ff4081;
+  margin-bottom: 2rem;
+  word-break: break-word;
+}
+
+/* Buttons container */
+.button-container {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Button shared styles */
+.yes-button,
+.no-button {
+  padding: 2% 20%;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Yes button */
+.yes-button {
+  
+  background-color: #4caf50;
+  color: white;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.yes-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+/* No button */
+.no-button {
+  margin-left: 3%;
+  margin-top: 1.5%;
+  position: absolute;
+  background-color: #f44336;
+  color: white;
+  box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3);
+}
+
+.no-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(244, 67, 54, 0.4);
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -------------------- */
+/* 🎯 Responsive Design */
+/* -------------------- */
+
+/* Medium devices: tablets */
+@media (max-width: 768px) {
+  .outer-box {
+    max-width: 90vw;
+    height: auto;
+  }
+
+  .inner-box h2 {
+    font-size: 1.4rem;
+  }
+
+  .yes-button,
+  .no-button {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Small devices: phones */
+@media (max-width: 480px) {
+  .inner-box {
+    padding: 1.5rem 0.8rem;
+  }
+
+  .inner-box h2 {
+    font-size: 1.2rem;
+  }
+
+  .yes-button,
+  .no-button {
+    padding: 0.5rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .button-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+}
